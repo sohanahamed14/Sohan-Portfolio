@@ -42,6 +42,6 @@ npm run build
 - **Sohan Ahammed** — Full Stack Developer & AI Engineer
 - **Website**: [sohanahammed14.vercel.app](https://sohanahammed14.vercel.app/)
 - **LinkedIn**: [sohanahamed14](https://www.linkedin.com/in/sohanahamed14/)
-- **YouTube**: [@sohanahamed14](https://www.youtube.com/@sohanahamed14)
+- **YouTube**: [@learnwithsohan14](https://www.youtube.com/@learnwithsohan14)
 - **GitHub**: [@sohanahamed14](https://github.com/sohanahamed14/)
-- **Facebook**: [sohan014](https://www.facebook.com/sohan014)
+- **Facebook**: [sohanahammed014](https://www.facebook.com/sohanahammed014)
