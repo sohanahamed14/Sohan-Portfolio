@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sohanahammed14.vercel.app/sitemap.xml
+Sitemap: https://sohanahmed.co.uk/sitemap.xml
