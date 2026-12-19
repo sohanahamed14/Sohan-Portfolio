@@ -199,10 +199,18 @@ async function runProgressivePreload() {
     }
   }
 
-  if ('requestIdleCallback' in window) {
-    window.requestIdleCallback(startWaves, { timeout: 600 })
+  const scheduleWaves = () => {
+    if ('requestIdleCallback' in window) {
+      window.requestIdleCallback(startWaves, { timeout: 600 })
+    } else {
+      setTimeout(startWaves, 200)
+    }
+  }
+
+  if (document.readyState === 'complete') {
+    scheduleWaves()
   } else {
-    setTimeout(startWaves, 150)
+    window.addEventListener('load', scheduleWaves, { once: true })
   }
 }
 

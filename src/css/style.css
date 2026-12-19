@@ -11,7 +11,7 @@
   --header-height: 70px;
 
   /* Pure Liquid Glass System Tokens */
-  --liquid-glass-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(255, 255, 255, 0.015) 50%, rgba(255, 255, 255, 0.04) 100%);
+  --liquid-glass-gradient: linear-gradient(135deg, rgba(12, 14, 22, 0.72) 0%, rgba(8, 10, 16, 0.62) 50%, rgba(14, 16, 24, 0.72) 100%);
   --liquid-glass-border: 1px solid rgba(255, 255, 255, 0.14);
   --liquid-glass-shadow: inset 1.5px 1.5px 2px 0 rgba(255, 255, 255, 0.45), inset -1.5px -1.5px 2px 0 rgba(255, 255, 255, 0.12), 0 12px 36px 0 rgba(0, 0, 0, 0.45);
   --liquid-glass-shadow-hover: inset 2px 2px 3px 0 rgba(255, 255, 255, 0.75), inset -2px -2px 3px 0 rgba(255, 255, 255, 0.2), 0 18px 45px 0 rgba(0, 0, 0, 0.6), 0 0 25px rgba(255, 87, 34, 0.25);
@@ -843,7 +843,7 @@ h3,
 .tag {
   display: inline-block;
   padding: 0.4rem 0.85rem;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(10, 12, 18, 0.55);
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow: inset 1px 1px 1px rgba(255, 255, 255, 0.2);
   border-radius: 8px;
@@ -1129,7 +1129,7 @@ h3,
 
 .tech-chip {
   padding: 0.35rem 0.85rem;
-  background: rgba(255, 255, 255, 0.05);
+  background: rgba(10, 12, 18, 0.55);
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow: inset 1px 1px 1px rgba(255, 255, 255, 0.25);
   border-radius: 8px;
@@ -1258,6 +1258,27 @@ h3,
   transform: translateY(-5px);
   border-color: rgba(255, 87, 34, 0.4);
   box-shadow: var(--liquid-glass-shadow-hover);
+}
+
+.cert-card-static {
+  cursor: default;
+}
+
+.cert-card-static:hover {
+  transform: none;
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: var(--liquid-glass-shadow);
+}
+
+.cert-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #4ade80;
+  width: fit-content;
 }
 
 .cert-highlight {
@@ -1411,7 +1432,7 @@ a.detail-val:hover {
 .form-input {
   width: 100%;
   padding: 0.9rem 1.2rem;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(10, 12, 18, 0.68);
   border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 14px;
   box-shadow: inset 1px 1px 2px rgba(255, 255, 255, 0.2), inset -1px -1px 2px rgba(0, 0, 0, 0.4);
@@ -1420,6 +1441,10 @@ a.detail-val:hover {
   font-family: var(--font-primary);
   font-size: 0.95rem;
   transition: all 0.25s ease;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.52);
 }
 
 .form-input:focus {
@@ -1722,10 +1747,11 @@ a.detail-val:hover {
 
   .hero-stats-glass-bar {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1rem 0.75rem;
-    padding: 1.15rem 1.15rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+    padding: 1rem;
     overflow-x: visible;
+    align-items: stretch;
   }
 
   .hero-stats-glass-bar .stat-divider {
@@ -1734,7 +1760,13 @@ a.detail-val:hover {
 
   .hero-stats-glass-bar .stat-cell {
     min-width: 0;
-    gap: 0.75rem;
+    overflow: hidden;
+    gap: 0.65rem;
+  }
+
+  .stat-info {
+    min-width: 0;
+    overflow: hidden;
   }
 
   .stat-icon-circle {
@@ -1747,7 +1779,21 @@ a.detail-val:hover {
   }
 
   .stat-channel-name {
-    font-size: 0.92rem;
+    font-size: 0.88rem;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .stat-channel-name span:first-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .stat-title {
+    font-size: 0.66rem;
+    line-height: 1.25;
   }
 
   .tech-grid,
@@ -1776,6 +1822,36 @@ a.detail-val:hover {
 
   .section-block {
     padding: 4.5rem 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-stats-glass-bar {
+    gap: 0.7rem;
+    padding: 0.9rem;
+  }
+
+  .hero-stats-glass-bar .stat-cell {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+    padding: 0.7rem 0.8rem;
+    border-radius: 14px;
+    background: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
+  .stat-icon-circle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .stat-number {
+    font-size: 1.15rem;
+  }
+
+  .stat-channel-name {
+    font-size: 0.82rem;
   }
 }
 
