@@ -45,3 +45,6 @@ npm run build
 - **YouTube**: [@learnwithsohan14](https://www.youtube.com/@learnwithsohan14)
 - **GitHub**: [@sohanahamed14](https://github.com/sohanahamed14/)
 - **Facebook**: [sohanahammed014](https://www.facebook.com/sohanahammed014)
+- **Instagram**: [sohanahammedbd](https://www.instagram.com/sohanahammedbd/)
+- **Threads**: [@sohanahammedbd](https://www.threads.net/@sohanahammedbd)
+- **X**: [@sohanahmmed014](https://x.com/sohanahmmed014)

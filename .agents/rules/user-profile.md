@@ -18,3 +18,6 @@ description: Author profile details, verified handles, and social links for Soha
 2. **YouTube Channel**: [https://www.youtube.com/@learnwithsohan14](https://www.youtube.com/@learnwithsohan14)
 3. **GitHub Profile**: [https://github.com/sohanahamed14/](https://github.com/sohanahamed14/)
 4. **Facebook Profile**: [https://www.facebook.com/sohanahammed014](https://www.facebook.com/sohanahammed014)
+5. **Instagram Profile**: [https://www.instagram.com/sohanahammedbd/](https://www.instagram.com/sohanahammedbd/)
+6. **Threads Profile**: [https://www.threads.net/@sohanahammedbd](https://www.threads.net/@sohanahammedbd)
+7. **X (Twitter) Profile**: [https://x.com/sohanahmmed014](https://x.com/sohanahmmed014)

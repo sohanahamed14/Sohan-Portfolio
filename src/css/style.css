@@ -507,6 +507,21 @@ h3,
   color: #1877f2;
 }
 
+.btn-social-icon[aria-label="Instagram"]:hover {
+  box-shadow: 0 8px 24px rgba(225, 48, 108, 0.4), inset 2px 2px 3px rgba(255,255,255,0.4);
+  color: #e1306c;
+}
+
+.btn-social-icon[aria-label="Threads"]:hover {
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3), inset 2px 2px 3px rgba(255,255,255,0.4);
+  color: #ffffff;
+}
+
+.btn-social-icon[aria-label="X"]:hover {
+  box-shadow: 0 8px 24px rgba(148, 163, 184, 0.35), inset 2px 2px 3px rgba(255,255,255,0.4);
+  color: #ffffff;
+}
+
 .btn-cv:hover {
   box-shadow: var(--liquid-glass-shadow-hover);
   transform: translateY(-2px);
@@ -559,6 +574,7 @@ h3,
 .hero-right-socials {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 2.2rem;
   padding-top: 1.5rem;
