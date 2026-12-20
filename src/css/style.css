@@ -1329,6 +1329,198 @@ h3,
   color: #ffab91;
 }
 
+/* Pure Liquid Glass Connect & Channels Section */
+.connect-direct-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.connect-direct-card {
+  background: var(--liquid-glass-gradient);
+  backdrop-filter: var(--liquid-glass-blur);
+  -webkit-backdrop-filter: var(--liquid-glass-blur);
+  border: var(--liquid-glass-border);
+  box-shadow: var(--liquid-glass-shadow);
+  border-radius: 22px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  min-width: 0;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.connect-direct-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 87, 34, 0.45);
+  box-shadow: var(--liquid-glass-shadow-hover);
+}
+
+.connect-direct-label {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-orange);
+  letter-spacing: 0.06em;
+}
+
+.connect-direct-value {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.connect-direct-value:hover {
+  color: #ff7043;
+}
+
+.connect-direct-meta {
+  font-size: 0.84rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.connect-direct-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+
+.connect-action-btn {
+  padding: 0.38rem 0.85rem;
+  border-radius: 8px;
+  background: rgba(255, 87, 34, 0.14);
+  border: 1px solid rgba(255, 87, 34, 0.32);
+  color: #ff8a65;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.connect-action-btn:hover {
+  background: rgba(255, 87, 34, 0.28);
+  border-color: rgba(255, 87, 34, 0.6);
+  color: #ffffff;
+}
+
+.connect-social-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.connect-social-card {
+  background: var(--liquid-glass-gradient);
+  backdrop-filter: var(--liquid-glass-blur);
+  -webkit-backdrop-filter: var(--liquid-glass-blur);
+  border: var(--liquid-glass-border);
+  box-shadow: var(--liquid-glass-shadow);
+  border-radius: 22px;
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  text-decoration: none;
+  min-width: 0;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.connect-social-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--liquid-glass-shadow-hover);
+}
+
+.connect-social-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.connect-social-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 12, 18, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  flex-shrink: 0;
+  transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.connect-social-arrow {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ff7043;
+}
+
+.connect-social-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.connect-social-handle {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.connect-social-desc {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.connect-social-card[data-platform="github"]:hover {
+  border-color: rgba(230, 237, 243, 0.45);
+}
+
+.connect-social-card[data-platform="github"]:hover .connect-social-icon {
+  color: #ffffff;
+  border-color: rgba(230, 237, 243, 0.45);
+}
+
+.connect-social-card[data-platform="linkedin"]:hover {
+  border-color: rgba(10, 102, 194, 0.55);
+}
+
+.connect-social-card[data-platform="linkedin"]:hover .connect-social-icon {
+  color: #38bdf8;
+  border-color: rgba(10, 102, 194, 0.55);
+}
+
+.connect-social-card[data-platform="youtube"]:hover {
+  border-color: rgba(255, 0, 0, 0.5);
+}
+
+.connect-social-card[data-platform="youtube"]:hover .connect-social-icon {
+  color: #ff4d4d;
+  border-color: rgba(255, 0, 0, 0.5);
+}
+
+.connect-social-card[data-platform="facebook"]:hover {
+  border-color: rgba(24, 119, 242, 0.55);
+}
+
+.connect-social-card[data-platform="facebook"]:hover .connect-social-icon {
+  color: #60a5fa;
+  border-color: rgba(24, 119, 242, 0.55);
+}
+
 /* Pure Liquid Glass Contact Card Wrap */
 .contact-card-wrap {
   background: var(--liquid-glass-gradient);
@@ -1709,6 +1901,11 @@ a.detail-val:hover {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .connect-direct-grid,
+  .connect-social-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .contact-card-wrap {
     grid-template-columns: 1fr;
     gap: 3rem;
@@ -1798,7 +1995,9 @@ a.detail-val:hover {
 
   .tech-grid,
   .credentials-grid,
-  .projects-grid-secondary {
+  .projects-grid-secondary,
+  .connect-direct-grid,
+  .connect-social-grid {
     grid-template-columns: 1fr;
   }
 

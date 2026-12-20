@@ -291,25 +291,29 @@ function initObservers() {
 // ── Copy Email Helper & Back-to-Top ────────────────────────
 
 function initUtilities() {
-  const copyBtn = document.getElementById('copy-email-btn')
-  if (copyBtn) {
-    copyBtn.addEventListener('click', async () => {
-      const email = copyBtn.dataset.email
-      if (!email) return
+  document.querySelectorAll('[data-copy], #copy-email-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const value = btn.dataset.copy || btn.dataset.email
+      if (!value) return
       try {
-        await navigator.clipboard.writeText(email)
-        const label = copyBtn.querySelector('.copy-label')
+        await navigator.clipboard.writeText(value)
+        const label = btn.querySelector('.copy-label')
         if (label) {
           label.textContent = 'Copied!'
-          setTimeout(() => {
+          clearTimeout(btn._copyTimer)
+          btn._copyTimer = setTimeout(() => {
             label.textContent = 'Copy'
           }, 2000)
         }
       } catch {
-        window.location.href = `mailto:${email}`
+        if (value.includes('@')) {
+          window.location.href = `mailto:${value}`
+        } else if (value.startsWith('+')) {
+          window.location.href = `tel:${value.replace(/\s+/g, '')}`
+        }
       }
     })
-  }
+  })
 
   if (backToTopBtn) {
     backToTopBtn.addEventListener('click', () => {
